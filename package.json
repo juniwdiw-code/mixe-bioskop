@@ -1,0 +1,21 @@
+{
+  "name": "sistem-tiket-bioskop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistem Tiket Bioskop - Vercel + Neon Postgres",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node --env-file=.env scripts/dev.js",
+    "db:setup": "node --env-file=.env db/migrate.js setup",
+    "db:schema": "node --env-file=.env db/migrate.js schema",
+    "db:seed": "node --env-file=.env db/migrate.js seed",
+    "db:reset": "node --env-file=.env db/migrate.js reset",
+    "test": "node test/smoke.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.17"
+  }
+}
